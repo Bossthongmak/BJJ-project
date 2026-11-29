@@ -6,7 +6,7 @@ student_record.display_student_records(student_record.bjj_student_record)
 print('------------------------------')
 
 print('NEW STUDENT ENTRY')
-student_record.add_new_student(student_record.bjj_student_record)
+# student_record.add_new_student(student_record.bjj_student_record)
 
 print('------------------------------')
 

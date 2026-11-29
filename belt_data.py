@@ -10,6 +10,6 @@ belt_tier = {
         "coral": 6
     }
 
-belt_tier_inverted = {
+belt_tier_to_color = {
         value: key for key, value in belt_tier.items()
     }

@@ -1,4 +1,5 @@
 
+import belt_data
 import inputvalidator
 
 # OG students to initialize the student record list. Each student is represented as a dictionary 
@@ -60,8 +61,32 @@ def find_student_by_name(bjj_student_record):
                 return student
         print("Student not found. Please try again.")
 
-def promote_student(student_name):
+def promote_student(bjj_student_record):
+
     print("PROMOTE STUDENT")
-    student_to_promote = find_student_by_name(student_name)
+
+    student_to_promote = find_student_by_name(bjj_student_record)
+                
     print(f"Promoting {student_to_promote['name']} from {student_to_promote['belt']} with {student_to_promote['stripes']} stripes.")
+    if student_to_promote['belt'] == max(belt_data.belt_tier.values()):
+            print("Already at the highest belt!")
+    else:
+        if student_to_promote['stripes'] < belt_data.MAX_STRIPE:
+            student_to_promote['stripes'] += 1
+            print(f"congratulations on {student_to_promote['stripes']} stripes {student_to_promote['belt']} belt!")
+
+        else:
+            student_to_promote_new_belt_tier = belt_data.belt_tier[student_to_promote['belt']] +1
+            print(f"new belt tier: {student_to_promote_new_belt_tier}")
+            student_to_promote['belt'] = belt_data.belt_tier_to_color[student_to_promote_new_belt_tier]
+            print(f"congratulations on your new {student_to_promote['belt']} belt!")
+
+
+
+            # student_to_promote['belt'] = belt_data.belt_tier_inverted
+            # student_to_promote['belt'] += 1
+            # student_to_promote['stripes'] = 0
+            # print(f"congratulations on your new {belt_data.belt_tier_inverted[student_to_promote['belt']]} belt!") 
+
+            
 
