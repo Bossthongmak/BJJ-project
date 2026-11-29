@@ -1,4 +1,7 @@
 # %%
+MAX_STRIPE = 4
+
+
 belt_tier = {
         "white": 1,
         "blue": 2,

@@ -11,7 +11,7 @@ def get_name(prompt: str) -> str:
 def get_age(prompt: str) -> int:
     while True:
         try:
-            user_input = int(input(prompt))
+            user_input = int(input(prompt.strip()))
             if user_input > 0:
                 return user_input
             else:
@@ -19,7 +19,7 @@ def get_age(prompt: str) -> int:
         except ValueError:
             print("Invalid input. Please enter a valid integer for age.")
 
-def get_belt_level(prompt: str) -> int:
+def get_belt_level(prompt: str) -> str:
     while True:
         user_input = input(prompt).strip().lower()
         if user_input in belt_data.belt_tier:
@@ -31,14 +31,14 @@ def get_stripe_level(prompt: str) -> int:
     while True:
 
         try:
-            user_input = int(input(prompt))
+            user_input = int(input(prompt).strip())
 
         except ValueError:
 
             print("Please enter a valid number.")
             continue
         
-        if 0 <= user_input <= 4:
+        if 0 <= user_input <= belt_data.MAX_STRIPE:
             return user_input
         else: 
             print("Invalid input. Please enter your stripe level (0-4).")

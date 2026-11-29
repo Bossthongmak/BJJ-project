@@ -1,6 +1,9 @@
 
 import inputvalidator
 
+# OG students to initialize the student record list. Each student is represented as a dictionary 
+# with keys for name, age, belt, and stripes.
+
 bjj_student_record = []
 
 bjj_student_record.append({"name": "sham", "age": 34, "belt": "black", "stripes": 2})
@@ -9,15 +12,15 @@ bjj_student_record.append({"name": "indio", "age": 26, "belt": "purple", "stripe
 bjj_student_record.append({"name": "nong", "age": 24, "belt": "blue", "stripes": 0})
 bjj_student_record.append({"name": "boss", "age": 34, "belt": "white","stripes": 4})
 
-print(bjj_student_record[2])
-
-bjj_student_record[1]["belt"] = "black"
-bjj_student_record[1]["stripes"] = 1
-print(bjj_student_record[1])
+# Function to display the student records in a formatted manner. It takes the list of student records 
+# as input and prints each student's details.
 
 def display_student_records(bjj_student_record):
     for index, student in enumerate(bjj_student_record, start=1):
         print(f"{index}: {student['name']} - {student['belt']} - {student['stripes']}")
+
+# Function to add a new student to the student record. It prompts the user for the student's name, age, 
+# belt level, and stripe level, and appends the new student to the list.
 
 def add_new_student(bjj_student_record):
 
@@ -33,6 +36,10 @@ def add_new_student(bjj_student_record):
         "stripes": stripes
     }
     bjj_student_record.append(new_student)
+
+# Function to find a student by name in the student record. It prompts the user for the student's name 
+# and searches the list for a matching student. If found, it returns the student's record; otherwise, 
+# it returns None.
 
 def find_student_by_name(bjj_student_record):
 
