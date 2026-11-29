@@ -17,7 +17,7 @@ student_record.display_student_records(student_record.bjj_student_record)
 
 # current_belt = inputvalidator.get_belt_level("Enter belt: ")
 # current_stripe = inputvalidator.get_stripe_level("Enter stripe: ")
-ready_for_promotion = inputvalidator.get_bool_input_for_promotion("ready for promotion?: ")
+# ready_for_promotion = inputvalidator.get_bool_input_for_promotion("ready for promotion?: ")
 
 student_record.add_new_student(student_record.bjj_student_record)
 
