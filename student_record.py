@@ -24,7 +24,15 @@ def display_student_records(bjj_student_record):
 
 def add_new_student(bjj_student_record):
 
-    name = inputvalidator.get_name("Enter the student's name: ")
+    while True:
+        name = inputvalidator.get_name("Enter the student's name: ")
+        for student in bjj_student_record:
+                    if student["name"].lower() == name.lower():
+                        print("Student already exists. Please enter a different name.")
+                        break
+        else:
+            break
+        
     age = inputvalidator.get_age("Enter the student's age: ")
     belt = inputvalidator.get_belt_level("Enter the student's belt level: ")
     stripes = inputvalidator.get_stripe_level("Enter the student's stripe level: ")

@@ -1,7 +1,3 @@
-# Next objective:
-                # 
-                # Multiple Promotion; More than one stripes.
-
 # %% 
 print('------------------------------')
 
@@ -18,7 +14,7 @@ print('------------------------------')
 
 # %%
 
-# student_record.add_new_student(student_record.bjj_student_record)
+student_record.add_new_student(student_record.bjj_student_record)
 
 print('------------------------------')
 
@@ -28,8 +24,8 @@ print('------------------------------')
 
 
 searched_student = student_record.find_student_by_name(student_record.bjj_student_record)
-
-print(f"Found student: {searched_student}")
-
+print('------------------------------')
+print(f"STUDENT FOUND \nName: {searched_student['name']} \nAge: {searched_student['age']} \nBelt: {searched_student['belt']} \nStripes: {searched_student['stripes']}")
+print('------------------------------')
 # %%
 
