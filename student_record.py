@@ -39,21 +39,16 @@ def add_new_student(bjj_student_record):
 
 # Function to find a student by name in the student record. It prompts the user for the student's name 
 # and searches the list for a matching student. If found, it returns the student's record; otherwise, 
-# it returns None.
+# the function continues to prompt the user until a valid student is found.
 
 def find_student_by_name(bjj_student_record):
 
     while True:
+
         name = inputvalidator.get_name("Enter the student's name to search: ")
 
         for student in bjj_student_record:
             if student["name"].lower() == name.lower():
                 return student
         print("Student not found. Please try again.")
-    
-    # name = inputvalidator.get_name("Enter the student's name to search: ")
 
-    # for student in bjj_student_record:
-    #     if student["name"].lower() == name.lower():
-    #         return student
-    # return None
