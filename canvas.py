@@ -53,4 +53,21 @@ list_of_list_test[0] = [9,9]
 print(list_of_list_test)
 list_of_list_test[0] = 'Whatever'
 print(list_of_list_test)
+
+# %%
+bjj_student_record = []
+bjj_student_record.append({"name": "Sham", "Age": 34, "belt": "Black", "stripes": 2, "promotion_readiness": False})
+bjj_student_record.append({"name": "Puma", "Age": 28, "belt": "Brown", "stripes": 0, "promotion_readiness": True})
+bjj_student_record.append({"name": "Indio", "Age": 26, "belt": "Purple", "stripes": 1, "promotion_readiness": False})
+bjj_student_record.append({"name": "Nong", "Age": 24, "belt": "Blue", "stripes": 0, "promotion_readiness": False})
+bjj_student_record.append({"name": "Boss", "Age": 34, "belt": "White", "stripes": 4, "promotion_readiness": False}
+                         )
+print(bjj_student_record[2])
+
+bjj_student_record[1]["belt"] = "Black"
+bjj_student_record[1]["stripes"] = 1
+print(bjj_student_record[1])
+
+for index, student in enumerate(bjj_student_record, start=1):
+    print(f"{index}: {student['name']} - {student['belt']} - {student['stripes']}")    
 # %%

@@ -7,12 +7,15 @@ print('------------------------------')
 
 import belt_data
 import inputvalidator
+import student_record
 # %%
 MAX_STRIPE = 4
 
 current_belt = inputvalidator.get_belt_level("Enter belt: ")
 current_stripe = inputvalidator.get_stripe_level("Enter stripe: ")
 ready_for_promotion = inputvalidator.get_bool_input_for_promotion("ready for promotion?: ")
+
+student_record.display_student_records(student_record.bjj_student_record)
 
 # %%
 if ready_for_promotion:    
