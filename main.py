@@ -11,13 +11,14 @@ import student_record
 # %%
 MAX_STRIPE = 4
 
+student_record.display_student_records(student_record.bjj_student_record)
+
+# %%
+
 current_belt = inputvalidator.get_belt_level("Enter belt: ")
 current_stripe = inputvalidator.get_stripe_level("Enter stripe: ")
 ready_for_promotion = inputvalidator.get_bool_input_for_promotion("ready for promotion?: ")
 
-student_record.display_student_records(student_record.bjj_student_record)
-
-# %%
 if ready_for_promotion:    
     
     if current_belt == max(belt_data.belt_tier.values()):

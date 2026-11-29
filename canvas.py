@@ -56,11 +56,11 @@ print(list_of_list_test)
 
 # %%
 bjj_student_record = []
-bjj_student_record.append({"name": "Sham", "Age": 34, "belt": "Black", "stripes": 2, "promotion_readiness": False})
-bjj_student_record.append({"name": "Puma", "Age": 28, "belt": "Brown", "stripes": 0, "promotion_readiness": True})
-bjj_student_record.append({"name": "Indio", "Age": 26, "belt": "Purple", "stripes": 1, "promotion_readiness": False})
-bjj_student_record.append({"name": "Nong", "Age": 24, "belt": "Blue", "stripes": 0, "promotion_readiness": False})
-bjj_student_record.append({"name": "Boss", "Age": 34, "belt": "White", "stripes": 4, "promotion_readiness": False}
+bjj_student_record.append({"name": "Sham", "age": 34, "belt": "Black", "stripes": 2, "promotion_readiness": False})
+bjj_student_record.append({"name": "Puma", "age": 28, "belt": "Brown", "stripes": 0, "promotion_readiness": True})
+bjj_student_record.append({"name": "Indio", "age": 26, "belt": "Purple", "stripes": 1, "promotion_readiness": False})
+bjj_student_record.append({"name": "Nong", "age": 24, "belt": "Blue", "stripes": 0, "promotion_readiness": False})
+bjj_student_record.append({"name": "Boss", "age": 34, "belt": "White", "stripes": 4, "promotion_readiness": False}
                          )
 print(bjj_student_record[2])
 
