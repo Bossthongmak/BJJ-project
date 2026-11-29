@@ -56,13 +56,16 @@ print(list_of_list_test)
 
 # %%
 bjj_student_record = []
-bjj_student_record.append({"name": "Sham", "age": 34, "belt": "Black", "stripes": 2, "promotion_readiness": False})
-bjj_student_record.append({"name": "Puma", "age": 28, "belt": "Brown", "stripes": 0, "promotion_readiness": True})
-bjj_student_record.append({"name": "Indio", "age": 26, "belt": "Purple", "stripes": 1, "promotion_readiness": False})
-bjj_student_record.append({"name": "Nong", "age": 24, "belt": "Blue", "stripes": 0, "promotion_readiness": False})
-bjj_student_record.append({"name": "Boss", "age": 34, "belt": "White", "stripes": 4, "promotion_readiness": False}
-                         )
+bjj_student_record.append({"name": "Sham", "age": 34, "belt": "Black", "stripes": 2})
+bjj_student_record.append({"name": "Puma", "age": 28, "belt": "Brown", "stripes": 0})
+bjj_student_record.append({"name": "Indio", "age": 26, "belt": "Purple", "stripes": 1})
+bjj_student_record.append({"name": "Nong", "age": 24, "belt": "Blue", "stripes": 0})
+bjj_student_record.append({"name": "Boss", "age": 34, "belt": "White", "stripes": 4})
+
+print(bjj_student_record)
 print(bjj_student_record[2])
+
+print(bjj_student_record[3]["name"])
 
 bjj_student_record[1]["belt"] = "Black"
 bjj_student_record[1]["stripes"] = 1
@@ -74,4 +77,10 @@ for index, student in enumerate(bjj_student_record, start=1):
 none_test = None
 if none_test is None:
     print("none_test is None")
+# %%
+
+fruits = [{"name": "apple"}, {"name": "banana"}, {"name": "cherry"}, {"name": "banana"}]
+print(fruits.index({"name": "cherry"}))
+print(fruits.index({"name": "cherry"}))
+print(bjj_student_record[0].keys())
 # %%
