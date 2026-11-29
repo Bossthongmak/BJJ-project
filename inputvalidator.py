@@ -11,7 +11,7 @@ def get_name(prompt: str) -> str:
 def get_age(prompt: str) -> int:
     while True:
         try:
-            user_input = int(input(prompt.strip()))
+            user_input = int(input(prompt).strip())
             if user_input > 0:
                 return user_input
             else:
@@ -41,8 +41,8 @@ def get_stripe_level(prompt: str) -> int:
         if 0 <= user_input <= belt_data.MAX_STRIPE:
             return user_input
         else: 
-            print("Invalid input. Please enter your stripe level (0-4).")
-        
+            print(f"Invalid input. Please enter your stripe level (0-{belt_data.MAX_STRIPE}).")
+
 def get_bool_input_for_promotion(prompt: str) -> bool:
     
     truthy = {"yes", "y", "true", "t", "1"}
