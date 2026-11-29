@@ -1,10 +1,29 @@
 import belt_data
 
+def get_name(prompt: str) -> str:
+    while True:
+        user_input = input(prompt).strip()
+        if user_input:
+            return user_input
+        else:
+            print("Invalid input. Please enter a valid name.")
+
+def get_age(prompt: str) -> int:
+    while True:
+        try:
+            user_input = int(input(prompt))
+            if user_input > 0:
+                return user_input
+            else:
+                print("Invalid input. Please enter a positive integer for age.")
+        except ValueError:
+            print("Invalid input. Please enter a valid integer for age.")
+
 def get_belt_level(prompt: str) -> int:
     while True:
         user_input = input(prompt).strip().lower()
         if user_input in belt_data.belt_tier:
-            return belt_data.belt_tier[user_input]
+            return user_input
         else: 
             print("Invalid input. Please enter your belt level.")
 
