@@ -60,3 +60,8 @@ def find_student_by_name(bjj_student_record):
                 return student
         print("Student not found. Please try again.")
 
+def promote_student(student_name):
+    print("PROMOTE STUDENT")
+    student_to_promote = find_student_by_name(student_name)
+    print(f"Promoting {student_to_promote['name']} from {student_to_promote['belt']} with {student_to_promote['stripes']} stripes.")
+
