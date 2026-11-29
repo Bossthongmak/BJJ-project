@@ -43,9 +43,17 @@ def add_new_student(bjj_student_record):
 
 def find_student_by_name(bjj_student_record):
 
-    name = inputvalidator.get_name("Enter the student's name to search: ")
+    while True:
+        name = inputvalidator.get_name("Enter the student's name to search: ")
 
-    for student in bjj_student_record:
-        if student["name"].lower() == name.lower():
-            return student
-    return None
+        for student in bjj_student_record:
+            if student["name"].lower() == name.lower():
+                return student
+        print("Student not found. Please try again.")
+    
+    # name = inputvalidator.get_name("Enter the student's name to search: ")
+
+    # for student in bjj_student_record:
+    #     if student["name"].lower() == name.lower():
+    #         return student
+    # return None

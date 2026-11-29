@@ -71,3 +71,7 @@ print(bjj_student_record[1])
 for index, student in enumerate(bjj_student_record, start=1):
     print(f"{index}: {student['name']} - {student['belt']} - {student['stripes']}")    
 # %%
+none_test = None
+if none_test is None:
+    print("none_test is None")
+# %%
