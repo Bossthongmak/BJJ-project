@@ -4,6 +4,9 @@ float_example = 0.5
 print(float_example**2)
 """
 # %%
+import belt_data
+
+
 belt_tier = {
     1: "white",
     2: "blue",
@@ -65,7 +68,7 @@ bjj_student_record.append({"name": "Boss", "age": 34, "belt": "White", "stripes"
 print(bjj_student_record)
 print(bjj_student_record[2])
 
-print(bjj_student_record[3]["name"])
+print(bjj_student_record[4]["name"])
 
 bjj_student_record[1]["belt"] = "Black"
 bjj_student_record[1]["stripes"] = 1
@@ -73,6 +76,17 @@ print(bjj_student_record[1])
 
 for index, student in enumerate(bjj_student_record, start=1):
     print(f"{index}: {student['name']} - {student['belt']} - {student['stripes']}")    
+# %%
+
+for student in bjj_student_record:
+    print(student["name"])
+for student in bjj_student_record:
+    print(student["age"])
+for student in bjj_student_record:
+    print(student["belt"])
+for student in bjj_student_record:
+    print(student["stripes"])
+
 # %%
 none_test = None
 if none_test is None:
@@ -83,4 +97,27 @@ fruits = [{"name": "apple"}, {"name": "banana"}, {"name": "cherry"}, {"name": "b
 print(fruits.index({"name": "cherry"}))
 print(fruits.index({"name": "cherry"}))
 print(bjj_student_record[0].keys())
+# %%
+# %%
+MAX_STRIPE = 4
+
+belt_tier = {
+        "white": 1,
+        "blue": 2,
+        "purple": 3,
+        "brown": 4,
+        "black": 5,
+        "coral": 6
+    }
+
+belt_tier_to_color = {
+        value: key for key, value in belt_tier.items()
+    }
+user_input = "WHITE"
+check = 0
+if user_input.lower() in belt_tier:
+    check = 1
+print(check)
+print(belt_tier)
+print(max(belt_tier.values()))
 # %%
