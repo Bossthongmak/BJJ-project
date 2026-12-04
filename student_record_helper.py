@@ -60,6 +60,10 @@ def find_student_by_name(bjj_student_roster):
             
         print("Student not found. Please try again.")
 
+# Function to update a student's record in the student roster. It prompts the user for the student's name,
+# and if the student is found, it allows the user to update the student's age, belt level, and stripe level. 
+# If the student is not found, it continues to prompt the user until a valid student is found.
+
 def update_student(bjj_student_roster):
 
     while True:

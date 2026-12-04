@@ -26,15 +26,21 @@
         },
         {
             "name": "boss",
-            "age": 34,
-            "belt": "white",
-            "stripes": 4
+            "age": 35,
+            "belt": "blue",
+            "stripes": 1
         },
         {
-            "name": "win",
-            "age": 24,
+            "name": "tee",
+            "age": 33,
             "belt": "white",
-            "stripes": 3
+            "stripes": 0
+        },
+        {
+            "name": "eli",
+            "age": 35,
+            "belt": "purple",
+            "stripes": 0
         }
     ]
 }

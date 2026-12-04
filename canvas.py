@@ -6,7 +6,7 @@ print(float_example**2)
 # %%
 import belt_data
 import json
-
+import inputvalidator
 
 belt_tier = {
     1: "white",
@@ -132,7 +132,77 @@ bjj_student_record.append({"name": "boss", "age": 34, "belt": "white","stripes":
 
 print(bjj_student_record)
 # %%
+import json
+import inputvalidator
+
 with open("carpe_diem_bkk_copy.json", "r") as file:
     data = json.load(file)
-    print(data)
+  
+# stripped down version of the display_student_records function from student_record_helper.py
+
+for index, student in enumerate(data["student_roster"], start=1):
+    print(f"{index}: {student['name']} - {student['age']} - {student['belt']} - {student['stripes']}")
+
+# %%
+
+# stripped down version of the add_new_student function from student_record_helper.py 
+
+while True:
+    name = inputvalidator.get_name("Enter new student's name: ")
+    for student in data["student_roster"]:
+        if student["name"].lower() == name.lower():
+            print("Student already exists. Please enter a different name.")
+            break
+    else:
+        break
+
+age = inputvalidator.get_age("Enter the student's age: ")
+belt = inputvalidator.get_belt_level("Enter the student's belt level: ")
+stripes = inputvalidator.get_stripe_level("Enter the student's stripe level: ")
+
+new_student = {
+    "name": name,
+    "age": age,
+    "belt": belt,
+    "stripes": stripes
+}
+data["student_roster"].append(new_student)
+print(f"Student {name} added successfully.")
+
+# %%
+
+# reprint the student roster after adding a new student
+
+for index, student in enumerate(data["student_roster"], start=1):
+    print(f"{index}: {student['name']} - {student['age']} - {student['belt']} - {student['stripes']}")
+
+# %%
+
+# stripped down version of the find_student_by_name function from student_record_helper.py
+
+while True:
+
+    name = inputvalidator.get_name("Enter the student's name to search: ")
+
+    for student in data["student_roster"]:
+        if student["name"].lower() == name.lower():
+            print(
+                "STUDENT FOUND\n"
+                f"Name: {student['name']}\n"
+                f"Age: {student['age']}\n"
+                f"Belt: {student['belt']}\n"
+                f"Stripes: {student['stripes']}")
+            break
+            # return student
+    else:
+        break
+        
+    print("Student not found. Please try again.")
+
+    
+# %%
+# data["student_roster"].append({"name": "win", "age": 24, "belt": "white", "stripes": 3})
+
+# with open("carpe_diem_bkk_copy.json", "w") as file:
+#     json.dump(data, file, indent=4)
 # %%
