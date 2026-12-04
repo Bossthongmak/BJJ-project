@@ -5,6 +5,7 @@ print(float_example**2)
 """
 # %%
 import belt_data
+import json
 
 
 belt_tier = {
@@ -130,4 +131,8 @@ bjj_student_record.append({"name": "nong", "age": 24, "belt": "blue", "stripes":
 bjj_student_record.append({"name": "boss", "age": 34, "belt": "white","stripes": 4})
 
 print(bjj_student_record)
+# %%
+with open("carpe_diem_bkk_copy.json", "r") as file:
+    data = json.load(file)
+    print(data)
 # %%

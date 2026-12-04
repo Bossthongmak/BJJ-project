@@ -56,7 +56,7 @@ def find_student_by_name(bjj_student_roster):
                     f"Age: {student['age']}\n"
                     f"Belt: {student['belt']}\n"
                     f"Stripes: {student['stripes']}")
-                return
+                return student
             
         print("Student not found. Please try again.")
 
